@@ -40,7 +40,7 @@ The **Server & Host Monitoring** market is estimated at **$15–20 billion annua
 
 ## 🌟 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|--------|-------------|
 | **[prometheus/prometheus](https://github.com/prometheus/prometheus)** | [![GitHub Repo stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social)](https://github.com/prometheus/prometheus/stargazers) | CNCF graduated time-series monitoring engine forming the backbone of modern cloud-native server metric collection, PromQL querying, and alerting. |
 | **[grafana/grafana](https://github.com/grafana/grafana)** | [![GitHub Repo stars](https://img.shields.io/github/stars/grafana/grafana?style=social)](https://github.com/grafana/grafana/stargazers) | Industry-standard open-source operational dashboarding platform for visualizing host fleet health, Node Exporter metrics, and multi-channel alerts. |
@@ -68,7 +68,7 @@ The **Server & Host Monitoring** market is estimated at **$15–20 billion annua
 | **[htop-dev/htop](https://github.com/htop-dev/htop)** | [![GitHub Repo stars](https://img.shields.io/github/stars/htop-dev/htop?style=social)](https://github.com/htop-dev/htop/stargazers) | Indispensable interactive cross-platform CLI process viewer and real-time host load monitor. |
 | **[smartmontools/smartmontools](https://github.com/smartmontools/smartmontools)** | [![GitHub Repo stars](https://img.shields.io/github/stars/smartmontools/smartmontools?style=social)](https://github.com/smartmontools/smartmontools/stargazers) | S.M.A.R.T. health monitoring and failure prediction for NVMe/SSD/HDD drives on bare-metal servers. |
 
-> **Sorting**: By GitHub stars (descending). Star badges link to each repo's stargazers page. Data as of December 2026.
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page. Data as of December 2026.
 
 ---
 
@@ -77,7 +77,7 @@ The **Server & Host Monitoring** market is estimated at **$15–20 billion annua
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
 1. Fork the repo
-2. Add your entry in the appropriate table (alphabetical within SaaS, by stars for OSS)
+2. Add your entry in the appropriate table (alphabetical within SaaS, by GitHub_Stars for OSS)
 3. Ensure pricing/free-tier data is specific and sourced
 4. Submit PR with a brief description
 
