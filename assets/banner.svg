@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <!-- Gradient for title text -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <!-- Gradient for subtitle text -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#c9d1d9"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for accent line -->
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+      <animate attributeName="x1" values="0%;100%;0%" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;0%;100%" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    
+    <!-- Pulse animation for dots -->
+    <radialGradient id="dotGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <animate attributeName="r" values="50%;100%;50%" dur="3s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <!-- Flowing gradient for cards -->
+    <linearGradient id="cardGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#21262d"/>
+      <stop offset="100%" style="stop-color:#161b22"/>
+    </linearGradient>
+    
+    <linearGradient id="cardGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1f6feb22"/>
+      <stop offset="100%" style="stop-color:#a371f722"/>
+    </linearGradient>
+    
+    <!-- Glow filter -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Soft glow for title -->
+    <filter id="textGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Animated floating particles (subtle) -->
+  <g opacity="0.15">
+    <circle cx="100" cy="80" r="2" fill="#58a6ff">
+      <animate attributeName="cy" values="80;60;80" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.4;0.15" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="200" cy="180" r="1.5" fill="#a371f7">
+      <animate attributeName="cy" values="180;200;180" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.3;0.15" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="350" cy="50" r="1" fill="#f78166">
+      <animate attributeName="cy" values="50;30;50" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="220" r="2" fill="#58a6ff">
+      <animate attributeName="cy" values="220;240;220" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.4;0.15" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="650" cy="100" r="1.5" fill="#a371f7">
+      <animate attributeName="cy" values="100;80;100" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.35;0.15" dur="6.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="800" cy="160" r="1" fill="#f78166">
+      <animate attributeName="cy" values="160;140;160" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.25;0.1" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="950" cy="60" r="2" fill="#58a6ff">
+      <animate attributeName="cy" values="60;40;60" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.4;0.15" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="240" r="1.5" fill="#a371f7">
+      <animate attributeName="cy" values="240;260;240" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.35;0.15" dur="6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Animated grid lines (subtle background pattern) -->
+  <g stroke="#30363d" stroke-width="0.5" opacity="0.3">
+    <line x1="0" y1="0" x2="1200" y2="0">
+      <animate attributeName="y1" values="0;300;0" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="0;300;0" dur="20s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="100" x2="1200" y2="100">
+      <animate attributeName="y1" values="100;400;100" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="100;400;100" dur="20s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="200" x2="1200" y2="200">
+      <animate attributeName="y1" values="200;500;200" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="200;500;200" dur="20s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Floating metric cards (animated, background) -->
+  <g opacity="0.4">
+    <!-- Card 1 - CPU metric -->
+    <g transform="translate(80, 120)">
+      <rect x="0" y="0" width="140" height="70" rx="8" fill="url(#cardGradient1)" stroke="#30363d" stroke-width="1"/>
+      <text x="10" y="22" font-family="monospace" font-size="11" fill="#8b949e">CPU Usage</text>
+      <text x="10" y="48" font-family="monospace" font-size="24" font-weight="bold" fill="#58a6ff">73%</text>
+      <rect x="10" y="55" width="120" height="4" rx="2" fill="#21262d">
+        <rect x="10" y="55" width="87.6" height="4" rx="2" fill="#58a6ff"/>
+      </rect>
+      <animate attributeName="opacity" values="0.4;0.6;0.4" dur="4s" repeatCount="indefinite"/>
+    </g>
+    
+    <!-- Card 2 - Memory metric -->
+    <g transform="translate(250, 140)">
+      <rect x="0" y="0" width="140" height="70" rx="8" fill="url(#cardGradient1)" stroke="#30363d" stroke-width="1"/>
+      <text x="10" y="22" font-family="monospace" font-size="11" fill="#8b949e">Memory</text>
+      <text x="10" y="48" font-family="monospace" font-size="24" font-weight="bold" fill="#a371f7">64%</text>
+      <rect x="10" y="55" width="120" height="4" rx="2" fill="#21262d">
+        <rect x="10" y="55" width="76.8" height="4" rx="2" fill="#a371f7"/>
+      </rect>
+      <animate attributeName="opacity" values="0.4;0.6;0.4" dur="4s" repeatCount="indefinite" begin="1s"/>
+    </g>
+    
+    <!-- Card 3 - Network metric -->
+    <g transform="translate(420, 110)">
+      <rect x="0" y="0" width="140" height="70" rx="8" fill="url(#cardGradient1)" stroke="#30363d" stroke-width="1"/>
+      <text x="10" y="22" font-family="monospace" font-size="11" fill="#8b949e">Network I/O</text>
+      <text x="10" y="48" font-family="monospace" font-size="24" font-weight="bold" fill="#f78166">1.2 GB/s</text>
+      <rect x="10" y="55" width="120" height="4" rx="2" fill="#21262d">
+        <rect x="10" y="55" width="90" height="4" rx="2" fill="#f78166"/>
+      </rect>
+      <animate attributeName="opacity" values="0.4;0.6;0.4" dur="4s" repeatCount="indefinite" begin="2s"/>
+    </g>
+    
+    <!-- Card 4 - Disk metric -->
+    <g transform="translate(80, 210)">
+      <rect x="0" y="0" width="140" height="70" rx="8" fill="url(#cardGradient1)" stroke="#30363d" stroke-width="1"/>
+      <text x="10" y="22" font-family="monospace" font-size="11" fill="#8b949e">Disk I/O</text>
+      <text x="10" y="48" font-family="monospace" font-size="24" font-weight="bold" fill="#3fb950">45%</text>
+      <rect x="10" y="55" width="120" height="4" rx="2" fill="#21262d">
+        <rect x="10" y="55" width="54" height="4" rx="2" fill="#3fb950"/>
+      </rect>
+      <animate attributeName="opacity" values="0.4;0.6;0.4" dur="4s" repeatCount="indefinite" begin="0.5s"/>
+    </g>
+    
+    <!-- Card 5 - Load metric -->
+    <g transform="translate(250, 220)">
+      <rect x="0" y="0" width="140" height="70" rx="8" fill="url(#cardGradient1)" stroke="#30363d" stroke-width="1"/>
+      <text x="10" y="22" font-family="monospace" font-size="11" fill="#8b949e">Load Avg</text>
+      <text x="10" y="48" font-family="monospace" font-size="24" font-weight="bold" fill="#d29922">2.34</text>
+      <rect x="10" y="55" width="120" height="4" rx="2" fill="#21262d">
+        <rect x="10" y="55" width="70" height="4" rx="2" fill="#d29922"/>
+      </rect>
+      <animate attributeName="opacity" values="0.4;0.6;0.4" dur="4s" repeatCount="indefinite" begin="1.5s"/>
+    </g>
+    
+    <!-- Card 6 - Uptime metric -->
+    <g transform="translate(420, 210)">
+      <rect x="0" y="0" width="140" height="70" rx="8" fill="url(#cardGradient1)" stroke="#30363d" stroke-width="1"/>
+      <text x="10" y="22" font-family="monospace" font-size="11" fill="#8b949e">Uptime</text>
+      <text x="10" y="48" font-family="monospace" font-size="24" font-weight="bold" fill="#58a6ff">99.99%</text>
+      <rect x="10" y="55" width="120" height="4" rx="2" fill="#21262d">
+        <rect x="10" y="55" width="119.8" height="4" rx="2" fill="#58a6ff"/>
+      </rect>
+      <animate attributeName="opacity" values="0.4;0.6;0.4" dur="4s" repeatCount="indefinite" begin="2.5s"/>
+    </g>
+  </g>
+  
+  <!-- Right side floating cards -->
+  <g opacity="0.35">
+    <g transform="translate(620, 100)">
+      <rect x="0" y="0" width="160" height="80" rx="10" fill="url(#cardGradient2)" stroke="#30363d" stroke-width="1"/>
+      <text x="15" y="25" font-family="monospace" font-size="10" fill="#8b949e">HOSTS MONITORED</text>
+      <text x="15" y="55" font-family="monospace" font-size="32" font-weight="bold" fill="#58a6ff">1,247</text>
+      <animate attributeName="opacity" values="0.35;0.55;0.35" dur="5s" repeatCount="indefinite"/>
+    </g>
+    
+    <g transform="translate(800, 100)">
+      <rect x="0" y="0" width="160" height="80" rx="10" fill="url(#cardGradient2)" stroke="#30363d" stroke-width="1"/>
+      <text x="15" y="25" font-family="monospace" font-size="10" fill="#8b949e">METRICS/SEC</text>
+      <text x="15" y="55" font-family="monospace" font-size="32" font-weight="bold" fill="#a371f7">892K</text>
+      <animate attributeName="opacity" values="0.35;0.55;0.35" dur="5s" repeatCount="indefinite" begin="1s"/>
+    </g>
+    
+    <g transform="translate(980, 100)">
+      <rect x="0" y="0" width="160" height="80" rx="10" fill="url(#cardGradient2)" stroke="#30363d" stroke-width="1"/>
+      <text x="15" y="25" font-family="monospace" font-size="10" fill="#8b949e">ALERTS ACTIVE</text>
+      <text x="15" y="55" font-family="monospace" font-size="32" font-weight="bold" fill="#f78166">23</text>
+      <animate attributeName="opacity" values="0.35;0.55;0.35" dur="5s" repeatCount="indefinite" begin="2s"/>
+    </g>
+  </g>
+  
+  <!-- Animated waveform/flow lines (background, very subtle) -->
+  <g stroke="url(#accentGradient)" stroke-width="1.5" fill="none" opacity="0.25" stroke-linecap="round">
+    <path d="M 50 280 Q 150 200 250 280 T 450 280 T 650 280 T 850 280 T 1050 280 T 1250 280">
+      <animate attributeName="d" values="M 50 280 Q 150 200 250 280 T 450 280 T 650 280 T 850 280 T 1050 280 T 1250 280; M 50 280 Q 150 240 250 280 T 450 280 T 650 280 T 850 280 T 1050 280 T 1250 280; M 50 280 Q 150 200 250 280 T 450 280 T 650 280 T 850 280 T 1050 280 T 1250 280" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 50 290 Q 150 220 250 290 T 450 290 T 650 290 T 850 290 T 1050 290 T 1250 290" stroke-dasharray="10,5">
+      <animate attributeName="d" values="M 50 290 Q 150 220 250 290 T 450 290 T 650 290 T 850 290 T 1050 290 T 1250 290; M 50 290 Q 150 250 250 290 T 450 290 T 650 290 T 850 290 T 1050 290 T 1250 290; M 50 290 Q 150 220 250 290 T 450 290 T 650 290 T 850 290 T 1050 290 T 1250 290" dur="7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Pulsing indicator dots (left side) -->
+  <g transform="translate(40, 40)">
+    <circle cx="0" cy="0" r="6" fill="url(#dotGradient)" filter="url(#glow)">
+      <animate attributeName="r" values="6;10;6" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="18" cy="0" r="4" fill="#a371f7" opacity="0.6">
+      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="2s" repeatCount="indefinite" begin="0.3s"/>
+    </circle>
+    <circle cx="32" cy="0" r="3" fill="#f78166" opacity="0.5">
+      <animate attributeName="opacity" values="0.2;0.7;0.2" dur="2s" repeatCount="indefinite" begin="0.6s"/>
+    </circle>
+  </g>
+  
+  <!-- Main Title - FOREGROUND -->
+  <text x="600" y="85" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="42" font-weight="800" fill="url(#titleGradient)" filter="url(#textGlow)" letter-spacing="1">Awesome Server & Host Monitoring</text>
+  
+  <!-- Subtitle - FOREGROUND -->
+  <text x="600" y="130" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.5">Curated SaaS Platforms & Open-Source Tools for Infrastructure Observability</text>
+  
+  <!-- Animated accent line under title - FOREGROUND -->
+  <line x1="400" y1="142" x2="800" y2="142" stroke="url(#accentGradient)" stroke-width="3" stroke-linecap="round" opacity="0.9">
+    <animate attributeName="stroke-dashoffset" values="0;400;0" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dasharray" values="400,0;200,200;400,0" dur="4s" repeatCount="indefinite"/>
+  </line>
+  
+  <!-- Version/Date badge - FOREGROUND -->
+  <g transform="translate(600, 170)">
+    <rect x="-85" y="-14" width="170" height="28" rx="14" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.95"/>
+    <text x="0" y="4" text-anchor="middle" font-family="monospace" font-size="12" font-weight="600" fill="#8b949e">Updated: December 2026</text>
+  </g>
+  
+  <!-- Tech stack badges - FOREGROUND -->
+  <g transform="translate(600, 215)" font-family="monospace" font-size="11">
+    <g transform="translate(-180, 0)">
+      <rect x="0" y="0" width="70" height="22" rx="4" fill="#1f6feb22" stroke="#1f6feb" stroke-width="1"/>
+      <text x="35" y="15" text-anchor="middle" fill="#58a6ff" font-weight="600">Prometheus</text>
+    </g>
+    <g transform="translate(-100, 0)">
+      <rect x="0" y="0" width="70" height="22" rx="4" fill="#f7816622" stroke="#f78166" stroke-width="1"/>
+      <text x="35" y="15" text-anchor="middle" fill="#f78166" font-weight="600">Grafana</text>
+    </g>
+    <g transform="translate(-20, 0)">
+      <rect x="0" y="0" width="60" height="22" rx="4" fill="#3fb95022" stroke="#3fb950" stroke-width="1"/>
+      <text x="30" y="15" text-anchor="middle" fill="#3fb950" font-weight="600">eBPF</text>
+    </g>
+    <g transform="translate(50, 0)">
+      <rect x="0" y="0" width="80" height="22" rx="4" fill="#a371f722" stroke="#a371f7" stroke-width="1"/>
+      <text x="40" y="15" text-anchor="middle" fill="#a371f7" font-weight="600">OpenTelemetry</text>
+    </g>
+    <g transform="translate(145, 0)">
+      <rect x="0" y="0" width="60" height="22" rx="4" fill="#d2992222" stroke="#d29922" stroke-width="1"/>
+      <text x="30" y="15" text-anchor="middle" fill="#d29922" font-weight="600">SNMP</text>
+    </g>
+    <g transform="translate(220, 0)">
+      <rect x="0" y="0" width="70" height="22" rx="4" fill="#58a6ff22" stroke="#58a6ff" stroke-width="1"/>
+      <text x="35" y="15" text-anchor="middle" fill="#58a6ff" font-weight="600">Kubernetes</text>
+    </g>
+  </g>
+  
+  <!-- Subtle animated border -->
+  <rect x="2" y="2" width="1196" height="296" fill="none" stroke="#30363d" stroke-width="2" rx="4" opacity="0.5">
+    <animate attributeName="opacity" values="0.3;0.6;0.3" dur="8s" repeatCount="indefinite"/>
+  </rect>
+</svg>
